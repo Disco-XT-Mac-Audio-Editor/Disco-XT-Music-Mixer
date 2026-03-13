@@ -5,7 +5,7 @@
 </div>  
 
 <div align="center">  
-<a href="https://aktautouta.github.io/.github/discoxt">  
+<a href="https://salidorandee.github.io/.github/disco-xt-audio-editing">  
 <img src="https://img.shields.io/badge/GET_Disco_XT-darkgreen?style=for-the-badge&logo=apple" alt="GET Disco XT">  
 </a>  
 </div>  
